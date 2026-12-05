@@ -1,4 +1,4 @@
-const CACHE_NAME = "taiwan-cp-guide-v52";
+const CACHE_NAME = "taiwan-cp-guide-v53";
 const CORE = [
   "./",
   "./index.html",
