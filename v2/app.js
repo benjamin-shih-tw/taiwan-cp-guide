@@ -251,6 +251,100 @@
     return promise;
   }
 
+  function compactNotionId(value) {
+    return String(value || "").replace(/-/g, "").toLowerCase();
+  }
+
+  function notionRecordBlock(blockMap, id) {
+    const cleanId = compactNotionId(id);
+    if (!cleanId) return null;
+    const blocks = blockMap?.block || {};
+    const dashedId = cleanId.replace(
+      /^([0-9a-f]{8})([0-9a-f]{4})([0-9a-f]{4})([0-9a-f]{4})([0-9a-f]{12})$/i,
+      "$1-$2-$3-$4-$5"
+    );
+    const entry = blocks[cleanId] || blocks[dashedId] ||
+      Object.values(blocks).find(item =>
+        compactNotionId(item?.value?.id) === cleanId
+      );
+    return entry?.value || null;
+  }
+
+  function isNotionPageBlock(block) {
+    return ["page", "child_page", "collection_view_page"].includes(
+      String(block?.type || "").toLowerCase()
+    );
+  }
+
+  function findNotionPageAncestor(blockMap, targetId) {
+    const cleanId = compactNotionId(targetId);
+    const targetBlock = notionRecordBlock(blockMap, cleanId);
+    if (!targetBlock) return null;
+
+    // A real page link should open that page. Only non-page blocks need their
+    // containing page resolved so the renderer can scroll to the block.
+    if (isNotionPageBlock(targetBlock)) {
+      return { pageId: cleanId, blockId: "" };
+    }
+
+    const visited = new Set([cleanId]);
+    let current = targetBlock;
+
+    while (current?.parent_id) {
+      const parentId = compactNotionId(current.parent_id);
+      if (!parentId || visited.has(parentId)) break;
+      visited.add(parentId);
+
+      const parent = notionRecordBlock(blockMap, parentId);
+      if (!parent) break;
+      if (isNotionPageBlock(parent)) {
+        return { pageId: parentId, blockId: cleanId };
+      }
+      current = parent;
+    }
+
+    return null;
+  }
+
+  async function loadNotionTargetPayload(targetId, fresh = false) {
+    const cleanId = compactNotionId(targetId);
+    const targetPayload = await loadNotionPayload(cleanId, fresh);
+    const resolved = findNotionPageAncestor(targetPayload.blockMap, cleanId);
+
+    if (!resolved?.blockId || !resolved.pageId || resolved.pageId === cleanId) {
+      return targetPayload;
+    }
+
+    try {
+      const pagePayload = await loadNotionPayload(resolved.pageId, fresh);
+      if (!pagePayload?.blockMap?.block) return targetPayload;
+
+      let blockMap = pagePayload.blockMap;
+      if (!notionRecordBlock(blockMap, cleanId)) {
+        // Keep the full page as the renderer root, but retain the clicked block
+        // if the page response omitted it from its initially materialized map.
+        blockMap = {
+          ...blockMap,
+          block: {
+            ...(targetPayload.blockMap?.block || {}),
+            ...(blockMap.block || {})
+          }
+        };
+      }
+
+      return {
+        ...pagePayload,
+        id: cleanId,
+        blockId: resolved.blockId,
+        resolvedPageId: resolved.pageId,
+        blockMap
+      };
+    } catch (error) {
+      console.warn("[Coding Course] containing Notion page unavailable", resolved.pageId, error);
+      return targetPayload;
+    }
+  }
+
   function warmLesson(pageId) {
     const cleanId = String(pageId || "").replace(/-/g, "").toLowerCase();
     if (!/^[0-9a-f]{32}$/.test(cleanId)) return;
@@ -260,7 +354,7 @@
 
     // Start both expensive pieces before the user actually opens the overlay.
     ensureNotionRenderer().catch(() => {});
-    loadNotionPayload(cleanId).catch(() => {});
+    loadNotionTargetPayload(cleanId).catch(() => {});
   }
 
   function bindLessonWarmup(node, pageId) {
@@ -636,12 +730,18 @@
   function router() {
     const hash = location.hash || "#/welcome";
     const clean = hash.replace(/^#\/?/, "");
-    const lessonMatch = clean.match(/^lesson\/([0-9a-f]{32})(?:\?block=([0-9a-f]{32}))?$/i);
+    const notionIdPattern = "(?:[0-9a-f]{32}|[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{4}-[0-9a-f]{12})";
+    const lessonMatch = clean.match(new RegExp(
+      "^lesson/(" + notionIdPattern + ")(?:\\?block=(" + notionIdPattern + "))?(?:#(" + notionIdPattern + "))?$",
+      "i"
+    ));
 
     if (lessonMatch) {
       const base = state.baseView === "home" ? "courses" : state.baseView;
       showView(base);
-      openLesson(lessonMatch[1], false, lessonMatch[2] || "");
+      const pageId = compactNotionId(lessonMatch[1]);
+      const blockId = compactNotionId(lessonMatch[2] || lessonMatch[3] || "");
+      openLesson(pageId, false, blockId);
       return;
     }
 
@@ -1342,18 +1442,36 @@
     return text;
   }
 
-  function notionPageIdFromUrl(url) {
+  function notionRouteFromUrl(url) {
     const raw = String(url || "").trim();
     const isNotionAbsolute = /^https?:\/\/(?:www\.)?(?:app\.)?notion\.(?:so|com)\//i.test(raw);
-    const isNotionRelative = /^\/p\/[0-9a-f]{32}(?=$|[?#/])/i.test(raw);
+    const isNotionRelative = /^\/p\//i.test(raw);
     if (!isNotionAbsolute && !isNotionRelative) return "";
-    const match = raw.match(/([0-9a-f]{32})(?=$|[?#/])/i);
-    return match ? match[1].toLowerCase() : "";
+
+    try {
+      const parsed = new URL(raw, location.href);
+      if (isNotionAbsolute && !/(^|\.)notion\.(?:so|com)$/i.test(parsed.hostname)) return "";
+
+      const path = decodeURIComponent(parsed.pathname || "");
+      const pageIds = path.match(
+        /(?:[0-9a-f]{32}|[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{4}-[0-9a-f]{12})(?=$|\/)/ig
+      );
+      const pageId = pageIds?.[pageIds.length - 1]?.replace(/-/g, "").toLowerCase();
+      const blockMatch = parsed.hash.match(
+        /^#([0-9a-f]{32}|[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})$/i
+      );
+      const blockId = blockMatch ? blockMatch[1].replace(/-/g, "").toLowerCase() : "";
+
+      return pageId
+        ? "#/lesson/" + pageId + (blockId ? "?block=" + blockId : "")
+        : "";
+    } catch (_) {
+      return "";
+    }
   }
 
   function routeNotionPageUrl(url) {
-    const id = notionPageIdFromUrl(url);
-    return id ? "#/lesson/" + id : url;
+    return notionRouteFromUrl(url) || url;
   }
 
   function preprocessNotionMarkdown(markdown) {
@@ -1494,7 +1612,8 @@
 
     try {
       const cleanId = String(pageId || "").replace(/-/g, "").toLowerCase();
-      const payload = await loadNotionPayload(cleanId, Boolean(courseMeta?.fresh));
+      const payload = await loadNotionTargetPayload(cleanId, Boolean(courseMeta?.fresh));
+      const resolvedBlockId = blockId || payload.blockId || "";
       previewCancelled = true;
       await rendererReady;
       if (rendererError) throw rendererError;
@@ -1528,7 +1647,7 @@
         onReady: () => {
           if (host.dataset.notionRenderToken !== token) return;
           if (makeToc) buildToc(host);
-          if (blockId) scrollToNotionBlock(host, blockId);
+          if (resolvedBlockId) scrollToNotionBlock(host, resolvedBlockId);
         },
         onError: error => {
           if (host.dataset.notionRenderToken !== token) return;
