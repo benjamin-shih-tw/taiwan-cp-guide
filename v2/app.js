@@ -730,7 +730,7 @@
   function router() {
     const hash = location.hash || "#/welcome";
     const clean = hash.replace(/^#\/?/, "");
-    const notionIdPattern = "(?:[0-9a-f]{32}|[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{4}-[0-9a-f]{12})";
+    const notionIdPattern = "(?:[0-9a-f]{32}|[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})";
     const lessonMatch = clean.match(new RegExp(
       "^lesson/(" + notionIdPattern + ")(?:\\?block=(" + notionIdPattern + "))?(?:#(" + notionIdPattern + "))?$",
       "i"
@@ -1454,7 +1454,7 @@
 
       const path = decodeURIComponent(parsed.pathname || "");
       const pageIds = path.match(
-        /(?:[0-9a-f]{32}|[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{4}-[0-9a-f]{12})(?=$|\/)/ig
+        /(?:[0-9a-f]{32}|[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})(?=$|\/)/ig
       );
       const pageId = pageIds?.[pageIds.length - 1]?.replace(/-/g, "").toLowerCase();
       const blockMatch = parsed.hash.match(
