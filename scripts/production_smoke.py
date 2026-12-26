@@ -15,21 +15,22 @@ SEGMENT_ID = "33092ab76d4080199eaafc456a0f2fb7"
 SEGMENT_CHILD_ID = "3c492ab76d40800ba2f5dd6bfd0026c1"
 SEGMENT_CHILD_PAGE = f"{BASE}/page/{SEGMENT_CHILD_ID}"
 
-REQUIRED_NOTION_TITLES = {
-    "00-13 Competitive Programming Essentials",
-    "00-15 Testing, Debugging & Stress Testing",
-    "03-07 Ternary Search",
-    "05-03 Greedy with Priority Queue",
-    "06-10 Directed Minimum Spanning Tree",
-    "06-11 Maximum Flow & Min Cut",
-    "06-12 Bipartite Matching",
-    "08-08 Edit Distance & LCS",
-    "08-09 DP Reconstruction & Lexicographic Answers",
-    "08-10 Monotonic Queue Optimization",
-    "08-11 Convex Hull Trick Optimization",
-    "12-04 KMP & Prefix Function",
-    "12-05 Z Algorithm",
-    "12-06 Trie",
+# Notion titles are editable; identity is the immutable page ID.
+REQUIRED_NOTION_IDS = {
+    "2e392ab76d4080f59f95d0827281ae23",  # 00-13 Competitive Programming Essentials
+    "3ec92ab76d408162b6f6c83ae4d7688f",  # 00-15 Testing, Debugging & Stress Testing
+    "3ec92ab76d4081fdba47dca4ab9ded98",  # 03-07 Ternary Search
+    "3ec92ab76d408190adefcdaa8f3f66d6",  # 05-03 Regret Greedy
+    "3ec92ab76d408138bba7d91f4392291d",  # 06-10 Directed Minimum Spanning Tree
+    "3ec92ab76d40810dbc1efc1fba61ac7a",  # 06-11 Maximum Flow & Min Cut
+    "3ec92ab76d4081ec94b6fa739fc70f72",  # 06-12 Bipartite Matching
+    "3ec92ab76d40812abfcbf692f281858b",  # 08-08 Edit Distance & LCS
+    "3ec92ab76d4081d59011ee64134dc769",  # 08-09 DP Reconstruction & Lexicographic Answers
+    "3ec92ab76d40810a80e7e01bde680c11",  # 08-10 Monotonic Queue Optimization
+    "3ec92ab76d40811487bafc306d3fdf7b",  # 08-11 Convex Hull Trick Optimization
+    "3ec92ab76d4081a4ac1fc315febdd727",  # 12-04 KMP & Prefix Function
+    "3ec92ab76d40817e9cd3f3bf03d59a3f",  # 12-05 Z Algorithm
+    "3ec92ab76d40819d9b98c2716b9b8688",  # 12-06 Trie
 }
 
 def get_json(url, attempts=8, timeout=65):
@@ -71,8 +72,8 @@ for attempt in range(1, 7):
         if item.get("type") == "assignment"
         and re.match(r"^Problem Ladder\s*[—-]", str(item.get("title") or ""), re.I)
     ]
-    live_titles = {str(item.get("title") or "").strip() for item in lectures}
-    missing_required = sorted(REQUIRED_NOTION_TITLES - live_titles)
+    live_ids = {str(item.get("id") or "").replace("-", "") for item in lectures}
+    missing_required = sorted(REQUIRED_NOTION_IDS - live_ids)
     if not missing_required and len(ladders) >= 75:
         break
     if attempt < 6:
@@ -87,9 +88,9 @@ lecture_titles = [str(item.get("title") or "").strip() for item in lectures]
 ladder_titles = [str(item.get("title") or "").strip() for item in ladders]
 assert len(lecture_titles) == len(set(lecture_titles)), "duplicate lecture titles in live Notion catalog"
 assert len(ladder_titles) == len(set(ladder_titles)), "duplicate Problem Ladder titles in live Notion catalog"
-assert not (REQUIRED_NOTION_TITLES - set(lecture_titles)), (
+assert not (REQUIRED_NOTION_IDS - live_ids), (
     "new Notion curriculum pages missing from live catalog: "
-    + ", ".join(sorted(REQUIRED_NOTION_TITLES - set(lecture_titles)))
+    + ", ".join(sorted(REQUIRED_NOTION_IDS - live_ids))
 )
 assert not any(title.startswith("HB ") for title in lecture_titles), "legacy HB course leaked into live catalog"
 assert not any(("附錄" in title or "appendix" in title.lower()) for title in lecture_titles), "appendix course leaked into live catalog"
