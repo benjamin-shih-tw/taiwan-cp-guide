@@ -1,4 +1,4 @@
-const CACHE_NAME = "taiwan-cp-guide-v53";
+const CACHE_NAME = "taiwan-cp-guide-v54";
 const CORE = [
   "./",
   "./index.html",
@@ -27,15 +27,15 @@ self.addEventListener("activate", event => {
   event.waitUntil(
     caches.keys()
       .then(keys => Promise.all(keys
-        .filter(key => key !== CACHE_NAME && key !== API_CACHE_NAME)
+        .filter(key => (key.startsWith("taiwan-cp-guide-") || key.startsWith("coding-course-live-api-")) && key !== CACHE_NAME && key !== API_CACHE_NAME)
         .map(key => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });
 
-const LIVE_API_ORIGIN = "https://benjaminshih.vercel.app";
+const LIVE_API_ORIGIN = self.location.hostname.endsWith(".github.io") ? "https://taiwan-cp-guide.vercel.app" : self.location.origin;
 const LIVE_API_PREFIX = "/api/coding-course/";
-const API_CACHE_NAME = "coding-course-live-api-v1";
+const API_CACHE_NAME = "coding-course-live-api-v2";
 
 async function cacheLiveResponse(request, response) {
   if (!response || !response.ok) return response;
@@ -44,26 +44,20 @@ async function cacheLiveResponse(request, response) {
   return response;
 }
 
-async function networkFirstWithFastFallback(request, timeoutMs) {
+async function networkFirst(request) {
+  // Manual refreshes must never read or populate the offline API cache.
+  if (new URL(request.url).searchParams.has("fresh")) return fetch(request);
   const cache = await caches.open(API_CACHE_NAME);
-  const cached = await cache.match(request);
-
-  const network = fetch(request)
-    .then(response => cacheLiveResponse(request, response))
-    .catch(error => {
-      if (cached) return cached;
-      throw error;
-    });
-
-  if (!cached) return network;
-
-  const timeout = new Promise(resolve => {
-    setTimeout(() => resolve(cached), timeoutMs);
-  });
-
-  // Use fresh data when the API is responsive; never make a repeat visit wait
-  // several seconds when a previously successful page is already cached.
-  return Promise.race([network, timeout]);
+  try {
+    const response = await fetch(request);
+    if (response.ok) return await cacheLiveResponse(request, response);
+    if (response.status < 500) return response; // Never resurrect deleted/missing pages.
+    return (await cache.match(request)) || response;
+  } catch (error) {
+    const cached = await cache.match(request);
+    if (cached) return cached;
+    throw error;
+  }
 }
 
 self.addEventListener("fetch", event => {
@@ -72,8 +66,7 @@ self.addEventListener("fetch", event => {
   const url = new URL(event.request.url);
 
   if (url.origin === LIVE_API_ORIGIN && url.pathname.startsWith(LIVE_API_PREFIX)) {
-    const isPage = url.pathname.includes("/page/");
-    event.respondWith(networkFirstWithFastFallback(event.request, isPage ? 650 : 1200));
+    event.respondWith(networkFirst(event.request));
     return;
   }
 

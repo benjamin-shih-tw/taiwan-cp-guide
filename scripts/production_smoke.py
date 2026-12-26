@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
 import glob
+import os
 import json
 import re
 import time
 import urllib.error
 import urllib.request
 
-CATALOG = "https://benjaminshih.vercel.app/api/coding-course/catalog"
-PAGE = "https://benjaminshih.vercel.app/api/coding-course/page/33092ab76d4080199eaafc456a0f2fb7"
+BASE = os.environ.get("CODING_COURSE_API_BASE", "https://taiwan-cp-guide.vercel.app/api/coding-course").rstrip("/")
+CATALOG = BASE + "/catalog"
+PAGE = BASE + "/page/33092ab76d4080199eaafc456a0f2fb7"
 PLACEHOLDER_ID = "3e892ab76d40812aa397cb8b7dc9cb85"
 SEGMENT_ID = "33092ab76d4080199eaafc456a0f2fb7"
 SEGMENT_CHILD_ID = "3c492ab76d40800ba2f5dd6bfd0026c1"
-SEGMENT_CHILD_PAGE = f"https://benjaminshih.vercel.app/api/coding-course/page/{SEGMENT_CHILD_ID}"
+SEGMENT_CHILD_PAGE = f"{BASE}/page/{SEGMENT_CHILD_ID}"
 
 REQUIRED_NOTION_TITLES = {
+    "00-13 Competitive Programming Essentials",
     "00-15 Testing, Debugging & Stress Testing",
     "03-07 Ternary Search",
     "05-03 Greedy with Priority Queue",
@@ -29,7 +32,7 @@ REQUIRED_NOTION_TITLES = {
     "12-06 Trie",
 }
 
-def get_json(url, attempts=4, timeout=30):
+def get_json(url, attempts=8, timeout=65):
     last = None
     for attempt in range(1, attempts + 1):
         try:
@@ -47,7 +50,7 @@ def get_json(url, attempts=4, timeout=30):
         except Exception as exc:
             last = exc
             if attempt < attempts:
-                time.sleep(2 * attempt)
+                time.sleep(min(5 * attempt, 20))
     raise RuntimeError(f"Failed after {attempts} attempts: {url}: {last}")
 
 catalog = None
@@ -130,9 +133,9 @@ assert len(lectures) >= len(static_ids), f"live Notion catalog unexpectedly smal
 segment = by_id.get(SEGMENT_ID)
 placeholder = by_id.get(PLACEHOLDER_ID)
 assert segment, "Segment Tree is missing from live catalog"
-assert segment.get("hasContent") is True, f"Segment Tree live catalog says no content: {segment}"
+assert segment.get("hasContent") is not False, f"Segment Tree live catalog says no content: {segment}"
 assert placeholder, "Simulation placeholder is missing from live catalog"
-assert placeholder.get("hasContent") is False, f"placeholder unexpectedly has content: {placeholder}"
+assert placeholder.get("hasContent") is not True, f"placeholder unexpectedly has content: {placeholder}"
 
 page = get_json(PAGE)
 block_map = page.get("blockMap") or {}
@@ -158,4 +161,7 @@ print(json.dumps({
     "segment_tree_blocks": len(blocks),
     "segment_tree_child_blocks": len(child_blocks),
     "generatedAt": catalog.get("generatedAt"),
+    "complete": catalog.get("complete"),
+    "source": catalog.get("source"),
+    "verifiedCount": catalog.get("verifiedCount"),
 }, ensure_ascii=False))

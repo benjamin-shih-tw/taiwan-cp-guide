@@ -55,7 +55,7 @@
   });
   const notionCourseMap = new Map(NOTION_COURSES.map(course => [course.id, course]));
 
-  const LIVE_API_BASE = "https://benjaminshih.vercel.app/api/coding-course";
+  const LIVE_API_BASE = (location.hostname.endsWith(".github.io") ? "https://taiwan-cp-guide.vercel.app" : location.origin) + "/api/coding-course";
   const PAGE_CACHE_TTL = 90_000;
   const PAGE_CACHE_LIMIT = 24;
   const STATIC_COURSE_FALLBACK = new Map(NOTION_COURSES.map(course => [course.id, { ...course }]));
@@ -223,7 +223,7 @@
 
       const payload = await response.json();
       const payloadId = String(payload.id || "").replace(/-/g, "").toLowerCase();
-      if (payloadId !== pageId || !payload.blockMap?.block) {
+      if (payloadId !== pageId || (!payload.blockMap?.block && typeof payload.markdown !== 'string')) {
         throw new Error("Notion API returned a mismatched page");
       }
       return rememberPagePayload(pageId, payload);
@@ -309,6 +309,7 @@
   async function loadNotionTargetPayload(targetId, fresh = false) {
     const cleanId = compactNotionId(targetId);
     const targetPayload = await loadNotionPayload(cleanId, fresh);
+    if (typeof targetPayload.markdown === 'string') return targetPayload;
     const resolved = findNotionPageAncestor(targetPayload.blockMap, cleanId);
 
     if (!resolved?.blockId || !resolved.pageId || resolved.pageId === cleanId) {
@@ -440,6 +441,17 @@
     const domains = Array.isArray(catalog.domains) && catalog.domains.length
       ? catalog.domains
       : NOTION_DOMAIN_ORDER.slice();
+    // A partial public Notion query may omit rows. Never erase known courses
+    // unless the server explicitly verified a complete data-source enumeration.
+    if (catalog.complete !== true) {
+      const items = new Map(catalog.items.map(item => [item.id, item]));
+      for (const [list, type] of [[NOTION_COURSES, "lecture"], [NOTION_LADDERS, "assignment"]]) {
+        for (const item of list) {
+          if (!items.has(item.id)) items.set(item.id, {...item, type, stale:true});
+        }
+      }
+      catalog = {...catalog, items:[...items.values()]};
+    }
 
     const signature = JSON.stringify([
       domains,
@@ -450,7 +462,8 @@
         String(item.details || ""),
         item.difficulty == null ? null : Number(item.difficulty),
         Array.isArray(item.domains) ? item.domains : [],
-        item.hasContent !== false,
+        item.hasContent,
+        item.stale === true,
         item.status || "",
         item.mastery || ""
       ]).sort((a, b) => String(a[0]).localeCompare(String(b[0])))
@@ -473,15 +486,16 @@
         ...fallback,
         id,
         title: String(item.title || fallback.title || "").trim(),
-        details: String(item.details || fallback.details || "").trim(),
-        difficulty: item.difficulty == null ? (fallback.difficulty ?? null) : Number(item.difficulty),
+        details: String(item.details ?? fallback.details ?? "").trim(),
+        difficulty: item.difficulty == null ? null : Number(item.difficulty),
         domains,
         domain: domains[0] || fallback.domain || "",
-        status: item.status || "",
-        mastery: item.mastery || "",
-        hasContent: item.hasContent !== false,
+        status: item.status || "not started",
+        mastery: item.mastery || "還沒上",
+        hasContent: typeof item.hasContent === "boolean" ? item.hasContent : null,
         isPlaceholder: item.hasContent === false,
-        live: true,
+        live: item.stale !== true,
+        stale: item.stale === true,
         notionUrl: item.notionUrl || fallback.notionUrl || ("https://app.notion.com/p/" + id),
         content: fallback.content || ""
       };
@@ -498,7 +512,7 @@
     ladders.sort((a,b)=>String(a.title||"").localeCompare(String(b.title||""),"en",{numeric:true}));
 
     NOTION_COURSES.splice(0, NOTION_COURSES.length, ...lectures);
-    if (hasLiveLadders) NOTION_LADDERS.splice(0, NOTION_LADDERS.length, ...ladders);
+    if (hasLiveLadders || catalog.complete === true) NOTION_LADDERS.splice(0, NOTION_LADDERS.length, ...ladders);
 
     Object.keys(NOTION_DOMAIN_RELATIONS).forEach(key => delete NOTION_DOMAIN_RELATIONS[key]);
     NOTION_COURSES.forEach(course => {
@@ -510,9 +524,24 @@
     return true;
   }
 
+  function setCatalogStatus(catalog) {
+    const el = document.getElementById("catalog-sync-status");
+    if (!el) return;
+    if (catalog?.complete) {
+      el.textContent = "Notion 已同步";
+      el.title = "已完整讀取 Notion 資料庫";
+    } else if (catalog?.source === "notion-public" && catalog.verifiedCount > 0) {
+      el.textContent = "Notion 部分同步 · 保留備份";
+      el.title = "部分資料未能驗證，顯示已知課程，不會刪除備份";
+    } else {
+      el.textContent = "使用課程備份";
+      el.title = "Notion 暫時無法完整讀取";
+    }
+  }
+
   async function loadLiveCatalog() {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 15000);
+    const timer = setTimeout(() => controller.abort(), 55_000);
     try {
       const response = await fetch(LIVE_API_BASE + "/catalog", {
         cache: "no-cache",
@@ -520,9 +549,11 @@
       });
       if (!response.ok) throw new Error("catalog " + response.status);
       const catalog = await response.json();
+      setCatalogStatus(catalog);
       return applyLiveCatalog(catalog);
     } catch (error) {
       console.warn("[Coding Course] live catalog unavailable; using static fallback", error);
+      setCatalogStatus(null);
       return false;
     } finally {
       clearTimeout(timer);
@@ -1215,7 +1246,8 @@
         domain: "",
         hasContent: true,
         isPlaceholder: false,
-        live: true,
+        live: item.stale !== true,
+        stale: item.stale === true,
         isNotionSubpage: true,
         content: fallbackPage.content || ""
       };
@@ -1566,11 +1598,7 @@
       return;
     }
 
-    if (courseMeta?.hasContent === false) {
-      renderLessonPlaceholder(host, courseMeta?.title);
-      return;
-    }
-
+    // A cached placeholder is not authoritative; attempt live loading.
     host.className = "notion-live-host";
     host.innerHTML =
       '<div class="notion-loading" aria-label="載入課程內容">' +
@@ -1633,6 +1661,17 @@
           renderNotionMarkdownInto(host, fallbackMarkdown, makeToc);
         } else {
           renderLessonPlaceholder(host, courseMeta?.title || payload.title);
+        }
+        return;
+      }
+
+      if (typeof payload.markdown === "string") {
+        host.className = "markdown-body";
+        renderOfficialMarkdown(host, payload.markdown, makeToc);
+        if (payload.truncated) {
+          const note = document.createElement("p");
+          note.textContent = "部分 Notion 區塊未能同步，請至原始 Notion 頁面查看全文。";
+          host.prepend(note);
         }
         return;
       }
@@ -1701,6 +1740,34 @@
     }
   }
 
+
+  function renderOfficialMarkdown(host, markdown, makeToc) {
+    // Render API-supplied markdown without allowing arbitrary embedded HTML,
+    // executable URLs, event handlers, forms, or active content.
+    const html = window.marked?.parse(String(markdown || ""));
+    if (!html) { host.textContent = markdown; return; }
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const allowed = new Set("P H1 H2 H3 H4 H5 H6 A IMG UL OL LI BLOCKQUOTE PRE CODE STRONG EM B I S DEL BR HR TABLE THEAD TBODY TR TH TD DETAILS SUMMARY SPAN DIV".split(" "));
+    for (const element of [...doc.body.querySelectorAll("*")]) {
+      if (!allowed.has(element.tagName)) { element.replaceWith(doc.createTextNode(element.textContent || "")); continue; }
+      for (const attr of [...element.attributes]) {
+        const name = attr.name.toLowerCase();
+        if (name === "href" || name === "src") {
+          try {
+            const url = new URL(attr.value, location.origin);
+            if (!["https:", "http:"].includes(url.protocol)) element.removeAttribute(name);
+          } catch { element.removeAttribute(name); }
+        } else if (!["alt", "title", "class", "colspan", "rowspan", "start", "open"].includes(name)) {
+          element.removeAttribute(name);
+        }
+      }
+      if (element.tagName === "A") element.setAttribute("rel", "noopener noreferrer");
+    }
+    host.replaceChildren(...doc.body.childNodes);
+    enhanceCodeBlocks(host);
+    renderLessonMath(host);
+    if (makeToc) buildToc(host);
+  }
 
   function renderNotionMarkdownInto(host, markdown, makeToc) {
     const source = String(markdown || "");
@@ -2116,8 +2183,12 @@
     window.addEventListener("popstate", scheduleRouter);
     router();
 
+    let refreshInFlight = false;
     const refreshCatalog = async () => {
+      if (refreshInFlight) return;
+      refreshInFlight = true;
       const changed = await loadLiveCatalog();
+      refreshInFlight = false;
       lastCatalogRefresh = Date.now();
       if (!changed) return;
       showView(state.baseView, true);

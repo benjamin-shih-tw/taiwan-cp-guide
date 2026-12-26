@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:notion": "esbuild v2/notion-renderer-entry.jsx --bundle --minify --format=iife --platform=browser --target=es2020 --outfile=v2/notion-renderer.js --loader:.woff=file --loader:.woff2=file --loader:.ttf=file --asset-names=notion-assets/[name]-[hash]"
+    "build:notion": "esbuild v2/notion-renderer-entry.jsx --bundle --minify --format=iife --platform=browser --target=es2020 --outfile=v2/notion-renderer.js --loader:.woff=file --loader:.woff2=file --loader:.ttf=file --asset-names=notion-assets/[name]-[hash]",
+    "test": "node --test tests/*.test.js"
   },
   "dependencies": {
     "esbuild": "^0.25.0",
@@ -14,6 +15,7 @@
     "react-notion-x": "7.12.1",
     "react-pdf": "^9.2.1",
     "marked": "^15.0.0",
-    "highlight.js": "^11.11.1"
+    "highlight.js": "^11.11.1",
+    "notion-client": "7.12.1"
   }
 }

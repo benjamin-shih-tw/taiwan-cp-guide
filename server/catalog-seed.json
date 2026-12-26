@@ -1,0 +1,2498 @@
+{
+  "generatedAt": "2026-12-26T14:30:48.909Z",
+  "domains": [
+    "00 Fundamentals",
+    "01 Complete Search & Simulation",
+    "02 STL & Basic Data Structures",
+    "03 Sorting & Searching",
+    "04 Prefix Sums",
+    "05 Greedy",
+    "06 Graphs",
+    "07 Trees",
+    "08 Dynamic Programming",
+    "09 Data Structures & Range Queries",
+    "10 Math",
+    "11 Geometry",
+    "12 Strings"
+  ],
+  "items": [
+    {
+      "id": "40f92ab76d40806098bae17878ebd667",
+      "title": "0",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/40f92ab76d40806098bae17878ebd667"
+    },
+    {
+      "id": "2f392ab76d4080d7a19af426c0398dce",
+      "title": "00-01 寫程式小習慣",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 0,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2f392ab76d4080d7a19af426c0398dce"
+    },
+    {
+      "id": "37e92ab76d4080378ac7e507609fd393",
+      "title": "00-02 我沒學過 C++ !",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 0,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080378ac7e507609fd393"
+    },
+    {
+      "id": "37e92ab76d4080cea63ddd66fb4205b8",
+      "title": "00-03 Variable",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080cea63ddd66fb4205b8"
+    },
+    {
+      "id": "37e92ab76d408078a97eef443858b3de",
+      "title": "00-04 I/O",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d408078a97eef443858b3de"
+    },
+    {
+      "id": "37e92ab76d4080ceb6b1d80eb7566a49",
+      "title": "00-05 Four Arithmetic Operations",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080ceb6b1d80eb7566a49"
+    },
+    {
+      "id": "37e92ab76d4080d29382c27edb67d8d5",
+      "title": "00-06 Advanced Operations",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080d29382c27edb67d8d5"
+    },
+    {
+      "id": "37e92ab76d4080a58161e64bf8bb982b",
+      "title": "00-07 Array",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080a58161e64bf8bb982b"
+    },
+    {
+      "id": "37e92ab76d4080bd8565df68351c9ff3",
+      "title": "00-08 Loop",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080bd8565df68351c9ff3"
+    },
+    {
+      "id": "37e92ab76d4080d88d8fff71abbe5c6b",
+      "title": "00-09 Function",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080d88d8fff71abbe5c6b"
+    },
+    {
+      "id": "37e92ab76d4080ef8fd6c1dbafacf768",
+      "title": "00-10 Recursion",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080ef8fd6c1dbafacf768"
+    },
+    {
+      "id": "37e92ab76d4080c68054cf028dd73ed0",
+      "title": "00-11 Struct",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080c68054cf028dd73ed0"
+    },
+    {
+      "id": "37e92ab76d4080458956cccda1cb88b5",
+      "title": "00-12 Time Complexity",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/37e92ab76d4080458956cccda1cb88b5"
+    },
+    {
+      "id": "2e392ab76d4080f59f95d0827281ae23",
+      "title": "00-13 Competitive Programming Essentials",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "先備知識",
+      "difficulty": 0,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": null,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d4080f59f95d0827281ae23"
+    },
+    {
+      "id": "2f092ab76d408081a00fe22eef47cad3",
+      "title": "00-14 C++ Shortcuts & Utilities",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": 0,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2f092ab76d408081a00fe22eef47cad3"
+    },
+    {
+      "id": "3ec92ab76d408162b6f6c83ae4d7688f",
+      "title": "00-15 Testing, Debugging & Stress Testing",
+      "type": "lecture",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408162b6f6c83ae4d7688f"
+    },
+    {
+      "id": "2f092ab76d4080ed822ed6b43456f994",
+      "title": "1-0,1-1.5",
+      "type": "assignment",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2f092ab76d4080ed822ed6b43456f994"
+    },
+    {
+      "id": "3e892ab76d40812aa397cb8b7dc9cb85",
+      "title": "01-01 Simulation with Arrays & Strings",
+      "type": "lecture",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d40812aa397cb8b7dc9cb85"
+    },
+    {
+      "id": "36e92ab76d40806bbf5af50e80105a2b",
+      "title": "01-02 Basic Complete Search / Enumeration",
+      "type": "lecture",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/36e92ab76d40806bbf5af50e80105a2b"
+    },
+    {
+      "id": "42c92ab76d40801d96c7fcbbf93d0c9e",
+      "title": "01-02 Bitmask Enumeration",
+      "type": "lecture",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/42c92ab76d40801d96c7fcbbf93d0c9e"
+    },
+    {
+      "id": "2f492ab76d4080b5acf2c7879a3ad728",
+      "title": "1-2,1-3",
+      "type": "assignment",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2f492ab76d4080b5acf2c7879a3ad728"
+    },
+    {
+      "id": "39192ab76d4080b8adcdfa2880de9b64",
+      "title": "01-03 Complete Search with Recursion",
+      "type": "lecture",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "進行中",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/39192ab76d4080b8adcdfa2880de9b64"
+    },
+    {
+      "id": "3e892ab76d4081e9aacdce6b86ed8be8",
+      "title": "01-04 Casework / Ad Hoc",
+      "type": "lecture",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081e9aacdce6b86ed8be8"
+    },
+    {
+      "id": "42c92ab76d4080899afbd0ccceddbbb2",
+      "title": "01-05 Meet in the middle",
+      "type": "lecture",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/42c92ab76d4080899afbd0ccceddbbb2"
+    },
+    {
+      "id": "3e892ab76d40816dbdc7f9cd010bfc59",
+      "title": "01-05 Meet-in-the-Middle",
+      "type": "lecture",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d40816dbdc7f9cd010bfc59"
+    },
+    {
+      "id": "2e392ab76d4080e395f4f494a3e8f880",
+      "title": "02-01 Vector, Pair & Iterator",
+      "type": "lecture",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "vector 基礎應用",
+      "difficulty": 2,
+      "status": "pending",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d4080e395f4f494a3e8f880"
+    },
+    {
+      "id": "2f492ab76d4080639225cd49db209e0c",
+      "title": "2-1,2-2",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2f492ab76d4080639225cd49db209e0c"
+    },
+    {
+      "id": "2e392ab76d40804a8528e27899e46dc3",
+      "title": "02-02 Queue Variants & Stack",
+      "type": "lecture",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "queue的各種變種和用途 stack 介紹",
+      "difficulty": 2,
+      "status": "done",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d40804a8528e27899e46dc3"
+    },
+    {
+      "id": "2e392ab76d4080028b6ffbb7dc2b29ed",
+      "title": "02-03 Sets & Maps",
+      "type": "lecture",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "兩個好用但我不常用的",
+      "difficulty": 2,
+      "status": "done",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d4080028b6ffbb7dc2b29ed"
+    },
+    {
+      "id": "2f492ab76d4080ca9e62d04228c8927a",
+      "title": "3-1",
+      "type": "assignment",
+      "domains": [
+        "05 Greedy"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2f492ab76d4080ca9e62d04228c8927a"
+    },
+    {
+      "id": "2e392ab76d40803e83b7ec46acf28ffb",
+      "title": "03-01 Introduction to Sorting",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "複習一下",
+      "difficulty": 1,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d40803e83b7ec46acf28ffb"
+    },
+    {
+      "id": "2e392ab76d40806c873ac58c7f3d77a3",
+      "title": "03-02 Sorting & Coordinate Compression",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "一些更快的東西",
+      "difficulty": 2,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d40806c873ac58c7f3d77a3"
+    },
+    {
+      "id": "38a92ab76d4080ad99d2ff847b5de635",
+      "title": "03-03 Custom Comparators & Structs",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": 3,
+      "status": "not started",
+      "mastery": "上完了",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/38a92ab76d4080ad99d2ff847b5de635"
+    },
+    {
+      "id": "33092ab76d40808c9a81d540a6d662a1",
+      "title": "03-04 Two Pointers & Sliding Window",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "雙指針 + 滑窗",
+      "difficulty": 4,
+      "status": "pending",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d40808c9a81d540a6d662a1"
+    },
+    {
+      "id": "33092ab76d408008a0a7c08a54a35c52",
+      "title": "03-05 Binary Search on Sorted Arrays",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "二分搜相關知識交代",
+      "difficulty": 3,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d408008a0a7c08a54a35c52"
+    },
+    {
+      "id": "38f92ab76d40807c8365dacdcacd8790",
+      "title": "03-06 Binary Search on Answer",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "上完了",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/38f92ab76d40807c8365dacdcacd8790"
+    },
+    {
+      "id": "3ec92ab76d4081fdba47dca4ab9ded98",
+      "title": "03-07 Ternary Search",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081fdba47dca4ab9ded98"
+    },
+    {
+      "id": "40f92ab76d4080e0976ed6b7da6fe6de",
+      "title": "03-08 Binary Lifting",
+      "type": "lecture",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/40f92ab76d4080e0976ed6b7da6fe6de"
+    },
+    {
+      "id": "33092ab76d4080e79badf5a1f860fc8c",
+      "title": "04-01 Prefix Sums & Difference Arrays",
+      "type": "lecture",
+      "domains": [
+        "04 Prefix Sums"
+      ],
+      "details": "差分 + 前綴",
+      "difficulty": 3,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d4080e79badf5a1f860fc8c"
+    },
+    {
+      "id": "3e892ab76d4081dea137ee9bb24bddf9",
+      "title": "04-02 More Prefix Sums / 2D Prefix Sums",
+      "type": "lecture",
+      "domains": [
+        "04 Prefix Sums"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081dea137ee9bb24bddf9"
+    },
+    {
+      "id": "2e392ab76d408025afbff43f58e25219",
+      "title": "05-01 Introduction to Greedy",
+      "type": "lecture",
+      "domains": [
+        "05 Greedy"
+      ],
+      "details": "不相交線段 和 常見題目",
+      "difficulty": 2,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d408025afbff43f58e25219"
+    },
+    {
+      "id": "3e892ab76d4081ee95dceb60f0c01c7e",
+      "title": "05-02 Greedy with Sorting",
+      "type": "lecture",
+      "domains": [
+        "05 Greedy"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081ee95dceb60f0c01c7e"
+    },
+    {
+      "id": "3ec92ab76d408190adefcdaa8f3f66d6",
+      "title": "05-03 Regret Greedy",
+      "type": "lecture",
+      "domains": [
+        "05 Greedy"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408190adefcdaa8f3f66d6"
+    },
+    {
+      "id": "2e392ab76d4080a894fed635920f9c3c",
+      "title": "06-01 Introduction to Graphs & Representation",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "圖論簡介 怎麼存一張圖",
+      "difficulty": 2,
+      "status": "pending",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d4080a894fed635920f9c3c"
+    },
+    {
+      "id": "3d492ab76d40807c8646ecb550723470",
+      "title": "06-02 Traversal,Bipartite,Cycle",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "圖的遍歷",
+      "difficulty": 3,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3d492ab76d40807c8646ecb550723470"
+    },
+    {
+      "id": "2e392ab76d40801c8e05e50e3ef06c86",
+      "title": "06-03 Gird Flood Fill",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "圖的種類",
+      "difficulty": 3,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d40801c8e05e50e3ef06c86"
+    },
+    {
+      "id": "33092ab76d4080ee9d38f7836636d5fa",
+      "title": "06-04 Shortest Paths",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "最短路演算法",
+      "difficulty": 6,
+      "status": "pending",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d4080ee9d38f7836636d5fa"
+    },
+    {
+      "id": "33092ab76d408043b128e639a17c2484",
+      "title": "06-05 Topological Sort & DAG DP",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "拓樸排序 & 有向圖最長路最短路",
+      "difficulty": 5,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d408043b128e639a17c2484"
+    },
+    {
+      "id": "33092ab76d40804a8ddae8a9c6090a1f",
+      "title": "06-06 DSU & Minimum Spanning Tree",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "最小生成樹",
+      "difficulty": 6,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d40804a8ddae8a9c6090a1f"
+    },
+    {
+      "id": "33092ab76d40802f813ed4ca344b6864",
+      "title": "06-07 SCC & Condensation",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "強連通分量以及連通性",
+      "difficulty": 6,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d40802f813ed4ca344b6864"
+    },
+    {
+      "id": "33092ab76d40803f9b93ca26e064c1bf",
+      "title": "06-08 Bridges, Articulation Points & BCC",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "橋 割點 以及邊雙連通分量",
+      "difficulty": 8,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d40803f9b93ca26e064c1bf"
+    },
+    {
+      "id": "3e892ab76d4081d49132d6cc34d59c79",
+      "title": "06-09 Functional Graphs",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081d49132d6cc34d59c79"
+    },
+    {
+      "id": "3ec92ab76d408138bba7d91f4392291d",
+      "title": "06-10 Directed Minimum Spanning Tree",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408138bba7d91f4392291d"
+    },
+    {
+      "id": "3ec92ab76d40810dbc1efc1fba61ac7a",
+      "title": "06-11 Maximum Flow & Min Cut",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40810dbc1efc1fba61ac7a"
+    },
+    {
+      "id": "3ec92ab76d4081ec94b6fa739fc70f72",
+      "title": "06-12 Bipartite Matching",
+      "type": "lecture",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081ec94b6fa739fc70f72"
+    },
+    {
+      "id": "33092ab76d4080b5be7beaa7cd896ef1",
+      "title": "07-01 Introduction to Trees & MST",
+      "type": "lecture",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "樹 介紹 以及最小生成樹",
+      "difficulty": 3,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d4080b5be7beaa7cd896ef1"
+    },
+    {
+      "id": "33092ab76d40808086f8e08bc241b356",
+      "title": "07-02 Tree dep sz diameter centroid",
+      "type": "lecture",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "樹資訊 & 應用",
+      "difficulty": 4,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d40808086f8e08bc241b356"
+    },
+    {
+      "id": "3e892ab76d4081f4a3ebea631573b28c",
+      "title": "07-03 kth ancestor & LCA",
+      "type": "lecture",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "倍增 以及 最低共同祖先",
+      "difficulty": 6,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081f4a3ebea631573b28c"
+    },
+    {
+      "id": "3e892ab76d408102aec4ce3bc4fe29b0",
+      "title": "07-04 Tree DP",
+      "type": "lecture",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "樹上動態規劃",
+      "difficulty": 8,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d408102aec4ce3bc4fe29b0"
+    },
+    {
+      "id": "3e892ab76d40814d9dc6d44031417468",
+      "title": "07-05 Euler tour HLD …",
+      "type": "lecture",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "歐拉回路 以及 奇怪剖分",
+      "difficulty": 10,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d40814d9dc6d44031417468"
+    },
+    {
+      "id": "2e392ab76d408076acd9d02a39ee64f3",
+      "title": "08-01 Introduction to DP",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "基礎知識交代",
+      "difficulty": 5,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d408076acd9d02a39ee64f3"
+    },
+    {
+      "id": "3e892ab76d408191a979d9f33c5f58c4",
+      "title": "08-02 Knapsack DP",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d408191a979d9f33c5f58c4"
+    },
+    {
+      "id": "3e892ab76d408178b59ff292e87b9256",
+      "title": "08-03 Paths on Grids",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d408178b59ff292e87b9256"
+    },
+    {
+      "id": "3e892ab76d4081ce9465cfa5633c9550",
+      "title": "08-04 Longest Increasing Subsequence",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081ce9465cfa5633c9550"
+    },
+    {
+      "id": "3e892ab76d4081b58001c57a495e4220",
+      "title": "08-05 Bitmask DP",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081b58001c57a495e4220"
+    },
+    {
+      "id": "3e892ab76d408121a81cee03805638ff",
+      "title": "08-06 Range DP",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d408121a81cee03805638ff"
+    },
+    {
+      "id": "3e892ab76d4081feb932e92efcede2f4",
+      "title": "08-07 Digit DP",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081feb932e92efcede2f4"
+    },
+    {
+      "id": "3ec92ab76d40812abfcbf692f281858b",
+      "title": "08-08 Edit Distance & LCS",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40812abfcbf692f281858b"
+    },
+    {
+      "id": "3ec92ab76d4081d59011ee64134dc769",
+      "title": "08-09 DP Reconstruction & Lexicographic Answers",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081d59011ee64134dc769"
+    },
+    {
+      "id": "3ec92ab76d40810a80e7e01bde680c11",
+      "title": "08-10 Monotonic Queue Optimization",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40810a80e7e01bde680c11"
+    },
+    {
+      "id": "3ec92ab76d40811487bafc306d3fdf7b",
+      "title": "08-11 Convex Hull Trick Optimization",
+      "type": "lecture",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40811487bafc306d3fdf7b"
+    },
+    {
+      "id": "33092ab76d40809c9543d94c24efa37a",
+      "title": "09-01 Monotonic Stack",
+      "type": "lecture",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "單調棧",
+      "difficulty": 4,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d40809c9543d94c24efa37a"
+    },
+    {
+      "id": "3e892ab76d4081c9a9f7dd9ac7bbb034",
+      "title": "09-02 Fenwick Tree (BIT)",
+      "type": "lecture",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081c9a9f7dd9ac7bbb034"
+    },
+    {
+      "id": "33092ab76d4080199eaafc456a0f2fb7",
+      "title": "09-03 Segment Tree",
+      "type": "lecture",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "線段樹",
+      "difficulty": 6,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d4080199eaafc456a0f2fb7"
+    },
+    {
+      "id": "3e892ab76d40811faaedc77ac94b29e9",
+      "title": "09-04 Sparse Table & RMQ",
+      "type": "lecture",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d40811faaedc77ac94b29e9"
+    },
+    {
+      "id": "3ea92ab76d4080f59e7bc42436b5466b",
+      "title": "09-05 Sqrt skill",
+      "type": "lecture",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ea92ab76d4080f59e7bc42436b5466b"
+    },
+    {
+      "id": "41392ab76d408015a657e36a8e388f3c",
+      "title": "09-06 mo’s algorithm",
+      "type": "lecture",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/41392ab76d408015a657e36a8e388f3c"
+    },
+    {
+      "id": "33092ab76d40806a80b9c4a4d2d3fec0",
+      "title": "10-01 Math Fundamentals",
+      "type": "lecture",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "數論基礎",
+      "difficulty": 3,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d40806a80b9c4a4d2d3fec0"
+    },
+    {
+      "id": "33092ab76d408075bf02c0aecbacaf15",
+      "title": "10-02 Number Theory & Modular Arithmetic",
+      "type": "lecture",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "數論進階",
+      "difficulty": 7,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d408075bf02c0aecbacaf15"
+    },
+    {
+      "id": "3e892ab76d4081cfb499c9e8ab05a172",
+      "title": "10-03 Combinatorics",
+      "type": "lecture",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081cfb499c9e8ab05a172"
+    },
+    {
+      "id": "3e892ab76d40814a87f5d65fd9b9e353",
+      "title": "10-04 Matrix Exponentiation",
+      "type": "lecture",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d40814a87f5d65fd9b9e353"
+    },
+    {
+      "id": "33092ab76d40802e8b3fe81a23b44576",
+      "title": "11-01 Geometry Basics",
+      "type": "lecture",
+      "domains": [
+        "11 Geometry"
+      ],
+      "details": "計算幾何介紹",
+      "difficulty": 8,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d40802e8b3fe81a23b44576"
+    },
+    {
+      "id": "39092ab76d4080479532e765d7a6b59e",
+      "title": "11-02 Sweep Line",
+      "type": "lecture",
+      "domains": [
+        "11 Geometry"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "進行中",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/39092ab76d4080479532e765d7a6b59e"
+    },
+    {
+      "id": "3e892ab76d40810f8e8ec16f2dc7a6ee",
+      "title": "11-03 Convex Hull",
+      "type": "lecture",
+      "domains": [
+        "11 Geometry"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d40810f8e8ec16f2dc7a6ee"
+    },
+    {
+      "id": "33092ab76d408067a9b3c3459edb680a",
+      "title": "12-01 String Basics",
+      "type": "lecture",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "字串基礎知識",
+      "difficulty": 2,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/33092ab76d408067a9b3c3459edb680a"
+    },
+    {
+      "id": "33092ab76d4080e396c2d21276ba88db",
+      "title": "12-02 String Hashing",
+      "type": "lecture",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "字串演算法",
+      "difficulty": 7,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d4080e396c2d21276ba88db"
+    },
+    {
+      "id": "3e892ab76d4081f8ad7aedb667c615ba",
+      "title": "12-03 Suffix Structures",
+      "type": "lecture",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "Coming soon",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081f8ad7aedb667c615ba"
+    },
+    {
+      "id": "3ec92ab76d4081a4ac1fc315febdd727",
+      "title": "12-04 KMP & Prefix Function",
+      "type": "lecture",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081a4ac1fc315febdd727"
+    },
+    {
+      "id": "3ec92ab76d40817e9cd3f3bf03d59a3f",
+      "title": "12-05 Z Algorithm",
+      "type": "lecture",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40817e9cd3f3bf03d59a3f"
+    },
+    {
+      "id": "3ec92ab76d40819d9b98c2716b9b8688",
+      "title": "12-06 Trie",
+      "type": "lecture",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": false,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40819d9b98c2716b9b8688"
+    },
+    {
+      "id": "3ec92ab76d4081ffa61ce0fcceadf98e",
+      "title": "Problem Ladder — 00-01 寫程式小習慣",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081ffa61ce0fcceadf98e"
+    },
+    {
+      "id": "3e892ab76d40810eb347d20c7c2e4a46",
+      "title": "Problem Ladder — 00-02 我沒學過 C++ !",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d40810eb347d20c7c2e4a46"
+    },
+    {
+      "id": "3ec92ab76d4081399d1dcb45b384cba6",
+      "title": "Problem Ladder — 00-03 Variable",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081399d1dcb45b384cba6"
+    },
+    {
+      "id": "3ec92ab76d4081a1ba2ccc9933403b6b",
+      "title": "Problem Ladder — 00-04 I/O",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081a1ba2ccc9933403b6b"
+    },
+    {
+      "id": "3f892ab76d40819e88c0f47445dfed53",
+      "title": "Problem Ladder — 00-05 Four Arithmetic Operations",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f892ab76d40819e88c0f47445dfed53"
+    },
+    {
+      "id": "3ec92ab76d4081789181d22a69b19939",
+      "title": "Problem Ladder — 00-06 Advanced Operations",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081789181d22a69b19939"
+    },
+    {
+      "id": "3f892ab76d408112b9f9d0cdca2e149c",
+      "title": "Problem Ladder — 00-07 Array",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f892ab76d408112b9f9d0cdca2e149c"
+    },
+    {
+      "id": "3f892ab76d4081e0bc1ae665c03022e0",
+      "title": "Problem Ladder — 00-08 Loop",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f892ab76d4081e0bc1ae665c03022e0"
+    },
+    {
+      "id": "3f892ab76d408135b3accde5ecff4784",
+      "title": "Problem Ladder — 00-09 Function",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f892ab76d408135b3accde5ecff4784"
+    },
+    {
+      "id": "3f892ab76d4081f4826cd8f4e4022d04",
+      "title": "Problem Ladder — 00-10 Recursion",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f892ab76d4081f4826cd8f4e4022d04"
+    },
+    {
+      "id": "3f892ab76d4081609950ca23d1abda58",
+      "title": "Problem Ladder — 00-11 Struct",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f892ab76d4081609950ca23d1abda58"
+    },
+    {
+      "id": "3ec92ab76d4081daa58de840f7c6ec7b",
+      "title": "Problem Ladder — 00-12 Time Complexity",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081daa58de840f7c6ec7b"
+    },
+    {
+      "id": "3f892ab76d40818fb3a5d626a301cb15",
+      "title": "Problem Ladder — 00-13 Competitive Programming Essentials",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f892ab76d40818fb3a5d626a301cb15"
+    },
+    {
+      "id": "3f892ab76d408188b51ce7e865722b17",
+      "title": "Problem Ladder — 00-14 C++ Shortcuts & Utilities",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f892ab76d408188b51ce7e865722b17"
+    },
+    {
+      "id": "3ec92ab76d4081acb02ff3d7e27edbe3",
+      "title": "Problem Ladder — 00-15 Testing, Debugging & Stress Testing",
+      "type": "assignment",
+      "domains": [
+        "00 Fundamentals"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081acb02ff3d7e27edbe3"
+    },
+    {
+      "id": "3ec92ab76d4081b5b0dad80352916fcb",
+      "title": "Problem Ladder — 01 Complete Search & Simulation · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081b5b0dad80352916fcb"
+    },
+    {
+      "id": "38f92ab76d4080d4b7f4c56c089daf56",
+      "title": "Problem Ladder — 01-01 Simulation with Arrays & Strings",
+      "type": "assignment",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "上完了",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/38f92ab76d4080d4b7f4c56c089daf56"
+    },
+    {
+      "id": "3ec92ab76d4081769073d7b047e7fc25",
+      "title": "Problem Ladder — 01-02 Basic Complete Search / Enumeration",
+      "type": "assignment",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081769073d7b047e7fc25"
+    },
+    {
+      "id": "3ec92ab76d40811ab4d3f50277e63d07",
+      "title": "Problem Ladder — 01-04 Casework / Ad Hoc",
+      "type": "assignment",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40811ab4d3f50277e63d07"
+    },
+    {
+      "id": "3ec92ab76d4081d4a9c2d131e5dc53ad",
+      "title": "Problem Ladder — 01-05 Meet-in-the-Middle",
+      "type": "assignment",
+      "domains": [
+        "01 Complete Search & Simulation"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081d4a9c2d131e5dc53ad"
+    },
+    {
+      "id": "3ec92ab76d40810fbe38dae31726a41d",
+      "title": "Problem Ladder — 02 STL & Basic Data Structures · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40810fbe38dae31726a41d"
+    },
+    {
+      "id": "3ec92ab76d408186a346e6517428cbea",
+      "title": "Problem Ladder — 02-01 Vector, Pair & Iterator",
+      "type": "assignment",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408186a346e6517428cbea"
+    },
+    {
+      "id": "3ec92ab76d40818bb50cdc18439de042",
+      "title": "Problem Ladder — 02-02 Queue Variants & Stack",
+      "type": "assignment",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40818bb50cdc18439de042"
+    },
+    {
+      "id": "3ec92ab76d4081ebb031c01b78e77595",
+      "title": "Problem Ladder — 02-03 Sets & Maps",
+      "type": "assignment",
+      "domains": [
+        "02 STL & Basic Data Structures"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081ebb031c01b78e77595"
+    },
+    {
+      "id": "3ec92ab76d4081199591e664b7cba5a8",
+      "title": "Problem Ladder — 03 Sorting & Searching · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081199591e664b7cba5a8"
+    },
+    {
+      "id": "3ec92ab76d408150afcbf91c5eb04660",
+      "title": "Problem Ladder — 03-01 Introduction to Sorting",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408150afcbf91c5eb04660"
+    },
+    {
+      "id": "3ec92ab76d408120b6e2eee637d411bd",
+      "title": "Problem Ladder — 03-02 Sorting & Coordinate Compression",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408120b6e2eee637d411bd"
+    },
+    {
+      "id": "3e892ab76d408152ab1fed571053561b",
+      "title": "Problem Ladder — 03-03 Custom Comparators & Structs",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d408152ab1fed571053561b"
+    },
+    {
+      "id": "3ec92ab76d408143b127d17123307e01",
+      "title": "Problem Ladder — 03-04 Two Pointers & Sliding Window",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408143b127d17123307e01"
+    },
+    {
+      "id": "3e892ab76d408180afe2c76f78173c80",
+      "title": "Problem Ladder — 03-05 Binary Search on Sorted Arrays",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d408180afe2c76f78173c80"
+    },
+    {
+      "id": "3e892ab76d4081929b7ccd6ec43fe656",
+      "title": "Problem Ladder — 03-06 Binary Search on Answer",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081929b7ccd6ec43fe656"
+    },
+    {
+      "id": "3ec92ab76d4081b89d75f96edf47cad4",
+      "title": "Problem Ladder — 03-07 Ternary Search",
+      "type": "assignment",
+      "domains": [
+        "03 Sorting & Searching"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081b89d75f96edf47cad4"
+    },
+    {
+      "id": "3ec92ab76d408153ab64c067e39c9542",
+      "title": "Problem Ladder — 04-01 Prefix Sums & Difference Arrays",
+      "type": "assignment",
+      "domains": [
+        "04 Prefix Sums"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408153ab64c067e39c9542"
+    },
+    {
+      "id": "3ec92ab76d408147987adbb1715ec229",
+      "title": "Problem Ladder — 04-02 More Prefix Sums / 2D Prefix Sums",
+      "type": "assignment",
+      "domains": [
+        "04 Prefix Sums"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408147987adbb1715ec229"
+    },
+    {
+      "id": "3ec92ab76d4081a892eaf3fd4443792c",
+      "title": "Problem Ladder — 05 Greedy · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "05 Greedy"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081a892eaf3fd4443792c"
+    },
+    {
+      "id": "3ec92ab76d408111819dd9d7cb68a736",
+      "title": "Problem Ladder — 05-01 Introduction to Greedy",
+      "type": "assignment",
+      "domains": [
+        "05 Greedy"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408111819dd9d7cb68a736"
+    },
+    {
+      "id": "3ec92ab76d40814a83e9d472bca00b10",
+      "title": "Problem Ladder — 05-03 Greedy with Priority Queue",
+      "type": "assignment",
+      "domains": [
+        "05 Greedy"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40814a83e9d472bca00b10"
+    },
+    {
+      "id": "3ec92ab76d4081b185cde43478cd21a9",
+      "title": "Problem Ladder — 06 Graphs · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081b185cde43478cd21a9"
+    },
+    {
+      "id": "3ec92ab76d4081b4b8b8f367d6ddcc76",
+      "title": "Problem Ladder — 06-01 Introduction to Graphs & Representation",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081b4b8b8f367d6ddcc76"
+    },
+    {
+      "id": "3e892ab76d4081eeac7af300f0d7c881",
+      "title": "Problem Ladder — 06-02 Graph Traversal (DFS/BFS)",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081eeac7af300f0d7c881"
+    },
+    {
+      "id": "3ec92ab76d408124b75af2b7702bdf00",
+      "title": "Problem Ladder — 06-03 Flood Fill",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408124b75af2b7702bdf00"
+    },
+    {
+      "id": "3ec92ab76d4081959c1ffdda6c752c27",
+      "title": "Problem Ladder — 06-04 Shortest Paths",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081959c1ffdda6c752c27"
+    },
+    {
+      "id": "3ec92ab76d4081a1b4f2ea20771802d3",
+      "title": "Problem Ladder — 06-05 Topological Sort",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081a1b4f2ea20771802d3"
+    },
+    {
+      "id": "3ec92ab76d40810d8db3d22f6bc06a1f",
+      "title": "Problem Ladder — 06-06 DSU & Minimum Spanning Tree",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40810d8db3d22f6bc06a1f"
+    },
+    {
+      "id": "3e892ab76d4081d8b08ddf594b1d9995",
+      "title": "Problem Ladder — 06-07 SCC & Condensation",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081d8b08ddf594b1d9995"
+    },
+    {
+      "id": "3e892ab76d408161a791d38e24ca3677",
+      "title": "Problem Ladder — 06-08 Bridges, Articulation Points & BCC",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d408161a791d38e24ca3677"
+    },
+    {
+      "id": "3ec92ab76d408160be8cc734d7a9adad",
+      "title": "Problem Ladder — 06-09 Functional Graphs",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408160be8cc734d7a9adad"
+    },
+    {
+      "id": "3ec92ab76d4081b196f3fa27ad8a10a7",
+      "title": "Problem Ladder — 06-10 Directed Minimum Spanning Tree",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081b196f3fa27ad8a10a7"
+    },
+    {
+      "id": "3ec92ab76d4081839480cbb3d6d53b50",
+      "title": "Problem Ladder — 06-11 Maximum Flow & Min Cut",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081839480cbb3d6d53b50"
+    },
+    {
+      "id": "3ec92ab76d4081de8397f3f45fa7122a",
+      "title": "Problem Ladder — 06-12 Bipartite Matching",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081de8397f3f45fa7122a"
+    },
+    {
+      "id": "3ec92ab76d4081978cf2d2b1f266055e",
+      "title": "Problem Ladder — 07 Trees · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081978cf2d2b1f266055e"
+    },
+    {
+      "id": "3ec92ab76d40812aaaf3ceef05c16172",
+      "title": "Problem Ladder — 07-01 Introduction to Trees",
+      "type": "assignment",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40812aaaf3ceef05c16172"
+    },
+    {
+      "id": "3ec92ab76d4081f58b5adf05e3c04a26",
+      "title": "Problem Ladder — 07-02 Euler Tour Technique",
+      "type": "assignment",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081f58b5adf05e3c04a26"
+    },
+    {
+      "id": "3ec92ab76d4081b79bf8cb2893249db7",
+      "title": "Problem Ladder — 07-03 Tree DP",
+      "type": "assignment",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081b79bf8cb2893249db7"
+    },
+    {
+      "id": "3ec92ab76d4081a2928df712de773a8d",
+      "title": "Problem Ladder — 07-04 Binary Lifting & LCA",
+      "type": "assignment",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081a2928df712de773a8d"
+    },
+    {
+      "id": "3ec92ab76d4081b9a5d6e672f6e37bdf",
+      "title": "Problem Ladder — 07-05 Rerooting DP",
+      "type": "assignment",
+      "domains": [
+        "07 Trees"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081b9a5d6e672f6e37bdf"
+    },
+    {
+      "id": "3ec92ab76d408125965cc3e104303ac8",
+      "title": "Problem Ladder — 08 Dynamic Programming · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408125965cc3e104303ac8"
+    },
+    {
+      "id": "3ec92ab76d40814c89f7d7bb2748cfcd",
+      "title": "Problem Ladder — 08-01 Introduction to DP",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40814c89f7d7bb2748cfcd"
+    },
+    {
+      "id": "3f992ab76d40814a9863fdb3f82a4d62",
+      "title": "Problem Ladder — 08-01 Tree Basics & One-Dimensional Tree DP",
+      "type": "assignment",
+      "domains": [
+        "06 Graphs"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "pending",
+      "mastery": "進行中",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3f992ab76d40814a9863fdb3f82a4d62"
+    },
+    {
+      "id": "2e392ab76d408019a704c34f01b2ab1c",
+      "title": "Problem Ladder — 08-02 Knapsack DP",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "刷 題 最 重 要",
+      "difficulty": 6,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/2e392ab76d408019a704c34f01b2ab1c"
+    },
+    {
+      "id": "36e92ab76d408039a26fcdf344458652",
+      "title": "Problem Ladder — 08-03 Paths on Grids",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/36e92ab76d408039a26fcdf344458652"
+    },
+    {
+      "id": "3ec92ab76d4081a7be3ff1c1833ac685",
+      "title": "Problem Ladder — 08-04 Longest Increasing Subsequence",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081a7be3ff1c1833ac685"
+    },
+    {
+      "id": "3ec92ab76d40815ea1aee2e04a57a64f",
+      "title": "Problem Ladder — 08-05 Bitmask DP",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40815ea1aee2e04a57a64f"
+    },
+    {
+      "id": "3ec92ab76d4081649c20fb2b4a81b968",
+      "title": "Problem Ladder — 08-06 Range DP",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081649c20fb2b4a81b968"
+    },
+    {
+      "id": "3ec92ab76d4081bf9e3ccf07e47f52fc",
+      "title": "Problem Ladder — 08-07 Digit DP",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081bf9e3ccf07e47f52fc"
+    },
+    {
+      "id": "3ec92ab76d40819e80fad2d57ab1df6f",
+      "title": "Problem Ladder — 08-08 Edit Distance & LCS",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40819e80fad2d57ab1df6f"
+    },
+    {
+      "id": "3ec92ab76d4081548943e6398027db84",
+      "title": "Problem Ladder — 08-09 DP Reconstruction & Lexicographic Answers",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081548943e6398027db84"
+    },
+    {
+      "id": "3ec92ab76d40819b8f13f39535ab9843",
+      "title": "Problem Ladder — 08-10 Monotonic Queue Optimization",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40819b8f13f39535ab9843"
+    },
+    {
+      "id": "3ec92ab76d4081cc8d51c7064fce1f87",
+      "title": "Problem Ladder — 08-11 Convex Hull Trick Optimization",
+      "type": "assignment",
+      "domains": [
+        "08 Dynamic Programming"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081cc8d51c7064fce1f87"
+    },
+    {
+      "id": "3ec92ab76d408184a5b4f3be594e983a",
+      "title": "Problem Ladder — 09 Data Structures & Range Queries · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408184a5b4f3be594e983a"
+    },
+    {
+      "id": "3ec92ab76d4081eda9acdad76954649e",
+      "title": "Problem Ladder — 09-01 Monotonic Stack",
+      "type": "assignment",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081eda9acdad76954649e"
+    },
+    {
+      "id": "33092ab76d408052ab69d57ace25461e",
+      "title": "Problem Ladder — 09-02 Fenwick Tree (BIT)",
+      "type": "assignment",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "fenwick 樹",
+      "difficulty": 6,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/33092ab76d408052ab69d57ace25461e"
+    },
+    {
+      "id": "3ec92ab76d40810b9e1fda67266be7c4",
+      "title": "Problem Ladder — 09-03 Segment Tree",
+      "type": "assignment",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40810b9e1fda67266be7c4"
+    },
+    {
+      "id": "3ec92ab76d408122a24aed6b2ef8ae84",
+      "title": "Problem Ladder — 09-04 Sparse Table & RMQ",
+      "type": "assignment",
+      "domains": [
+        "09 Data Structures & Range Queries"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408122a24aed6b2ef8ae84"
+    },
+    {
+      "id": "3ec92ab76d408160987dcd4aa0449b06",
+      "title": "Problem Ladder — 10 Math · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408160987dcd4aa0449b06"
+    },
+    {
+      "id": "3e892ab76d408119bd53ce739e81f39f",
+      "title": "Problem Ladder — 10-01 Math Fundamentals",
+      "type": "assignment",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d408119bd53ce739e81f39f"
+    },
+    {
+      "id": "3ec92ab76d408154b412f0a2f43b9539",
+      "title": "Problem Ladder — 10-02 Number Theory & Modular Arithmetic",
+      "type": "assignment",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408154b412f0a2f43b9539"
+    },
+    {
+      "id": "3ec92ab76d40816a9817c3aa08b71005",
+      "title": "Problem Ladder — 10-03 Combinatorics",
+      "type": "assignment",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40816a9817c3aa08b71005"
+    },
+    {
+      "id": "3ec92ab76d4081988859deeeefa16650",
+      "title": "Problem Ladder — 10-04 Matrix Exponentiation",
+      "type": "assignment",
+      "domains": [
+        "10 Math"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081988859deeeefa16650"
+    },
+    {
+      "id": "3ec92ab76d40817f9fa1f6abbe1952c3",
+      "title": "Problem Ladder — 11-01 Geometry Basics",
+      "type": "assignment",
+      "domains": [
+        "11 Geometry"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40817f9fa1f6abbe1952c3"
+    },
+    {
+      "id": "3e892ab76d4081dd8547f9c0bddea98f",
+      "title": "Problem Ladder — 11-02 Sweep Line",
+      "type": "assignment",
+      "domains": [
+        "11 Geometry"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3e892ab76d4081dd8547f9c0bddea98f"
+    },
+    {
+      "id": "3ec92ab76d408159b372fd9ae1458e20",
+      "title": "Problem Ladder — 12 Strings · Chapter Review",
+      "type": "assignment",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408159b372fd9ae1458e20"
+    },
+    {
+      "id": "3ec92ab76d408135bcb5d12e30ba5b31",
+      "title": "Problem Ladder — 12-01 String Basics",
+      "type": "assignment",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d408135bcb5d12e30ba5b31"
+    },
+    {
+      "id": "3ec92ab76d4081ca936fdc508036c69a",
+      "title": "Problem Ladder — 12-02 String Hashing",
+      "type": "assignment",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081ca936fdc508036c69a"
+    },
+    {
+      "id": "3ec92ab76d4081e1a78ad5186d6f966b",
+      "title": "Problem Ladder — 12-04 KMP & Prefix Function",
+      "type": "assignment",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081e1a78ad5186d6f966b"
+    },
+    {
+      "id": "3ec92ab76d40815fa79cdadea8009b7d",
+      "title": "Problem Ladder — 12-05 Z Algorithm",
+      "type": "assignment",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d40815fa79cdadea8009b7d"
+    },
+    {
+      "id": "3ec92ab76d4081aa9af4e171c56e48e9",
+      "title": "Problem Ladder — 12-06 Trie",
+      "type": "assignment",
+      "domains": [
+        "12 Strings"
+      ],
+      "details": "",
+      "difficulty": null,
+      "status": "not started",
+      "mastery": "還沒上",
+      "hasContent": true,
+      "notionUrl": "https://app.notion.com/p/3ec92ab76d4081aa9af4e171c56e48e9"
+    }
+  ]
+}

@@ -49,3 +49,19 @@
 ## 🛠️ 專案說明與同步機制
 本專案的 `tutorials/` 目錄下存放了與 Notion 課程同步的講義 Markdown 檔案，可執行 `scripts/` 下的指令進行同步：
 - `python3 scripts/sync_notion_tutorials.py`：將緩存的 Notion 課程講義套用至 `tutorials/*.md`。
+
+## Coding Course 獨立 Notion API
+
+課程網站使用自己的 Vercel API（`/api/coding-course/catalog`、`/api/coding-course/page/:id`）。
+GitHub Pages 靜態版本使用同一個 taiwan-cp-guide Vercel API。兩者不依賴個人 Blog。
+Notion 原始資料庫為 Coding Course 的 Topics 與 Domains；只展示課程既有的 lecture / assignment 類型。
+
+預設讀取公開 Notion 資料並保留上一次已知的課程清單；公開 view 無法保證完整性，回傳 `complete: false` 時不會把暫時缺少的資料當成刪除。
+若需完整、分頁式的官方 Notion API：
+1. 建立獨立的只讀 Notion integration，僅分享 Coding Course 的 Topics / Domains（請確認其中 lecture / assignment 是預期公開的內容）。
+2. 在 taiwan-cp-guide 的 Vercel Settings → Environment Variables 增加 `CODING_COURSE_NOTION_TOKEN`，選擇 Production 與 Preview。
+3. 重新部署，檢查 catalog 的 `source: "notion-official"`、`complete: true`。
+4. 官方 API 也可為已確認屬於課程目錄的頁面提供 Markdown 備援；公開 Notion blockMap 仍優先用於完整排版。
+不得將 token 放入 front-end、GitHub 檔案或公開紀錄。
+
+測試：`npm test`；部署後 `python3 scripts/production_smoke.py`。

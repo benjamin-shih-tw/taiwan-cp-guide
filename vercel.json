@@ -2,6 +2,14 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/api/coding-course/catalog",
+      "destination": "/api/coding-course?route=catalog"
+    },
+    {
+      "source": "/api/coding-course/page/:id",
+      "destination": "/api/coding-course?id=:id"
+    },
+    {
       "source": "/taiwan-cp-guide/(.*)",
       "destination": "/$1"
     },
@@ -38,5 +46,11 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/coding-course.js": {
+      "maxDuration": 60,
+      "includeFiles": "server/catalog-seed.json"
+    }
+  }
 }

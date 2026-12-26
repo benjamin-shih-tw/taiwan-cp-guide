@@ -11,7 +11,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-API = "https://benjaminshih.vercel.app/api/coding-course/page/"
+API = "https://taiwan-cp-guide.vercel.app/api/coding-course/page/"
 DEST = ROOT / "v2/notion-images"
 MAP = ROOT / "data/notion_image_mirror.js"
 URL = re.compile(r"https://prod-files-secure\.s3\.[^\s)]+")
